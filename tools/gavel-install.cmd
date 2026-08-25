@@ -64,6 +64,12 @@ if exist "%TARGET%" rmdir /s /q "%TARGET%"
 mkdir "%TARGET%" 2>nul
 tar -xf "%WORK%\%ZIPNAME%" -C "%TARGET%"
 if errorlevel 1 goto :extract_failed
+rem electron-builder --dir produces win-unpacked\, and a plain --win zip does
+rem not. Flatten the nested case so Gavel.exe is where the shortcuts expect it.
+if exist "%TARGET%\win-unpacked\Gavel.exe" (
+  xcopy /E /Y /Q "%TARGET%\win-unpacked\*" "%TARGET%\" >nul
+  rmdir /s /q "%TARGET%\win-unpacked"
+)
 if not exist "%TARGET%\Gavel.exe" goto :extract_failed
 echo        Gavel.exe in place
 

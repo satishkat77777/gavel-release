@@ -16,7 +16,7 @@ rem   gavel-install.cmd                            install, configure later
 rem   gavel-install.cmd http://10.101.47.187:3000  install and set the backend
 rem ---------------------------------------------------------------------------
 
-set "REPO=satishkat77777/gavel-releases"
+set "REPO=satishkat77777/gavel-release"
 set "BASE=https://github.com/%REPO%/releases/latest/download"
 set "ZIPNAME=Gavel-win.zip"
 set "WORK=%TEMP%\gavel-setup"

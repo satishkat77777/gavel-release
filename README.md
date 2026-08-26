@@ -4,9 +4,9 @@ Desktop client for Katy ISD Board of Trustees. Real-time governance assistant th
 
 ## Download
 
-**[Download Latest Release (Windows x64)](https://github.com/satishkat77777/gavel-releases/releases/latest)**
+**[Download Latest Release (Windows x64)](https://github.com/satishkat77777/gavel-release/releases/latest)**
 
-Or download a specific version from the [Releases](https://github.com/satishkat77777/gavel-releases/releases) page.
+Or download a specific version from the [Releases](https://github.com/satishkat77777/gavel-release/releases) page.
 
 ## Installation
 

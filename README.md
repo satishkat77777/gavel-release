@@ -1,68 +1,40 @@
-# Gavel - Board Governance AI
+# Gavel
 
-Desktop client for Katy ISD Board of Trustees. Real-time governance assistant that monitors your screen and answers questions about board policy, meeting history, and TOMA compliance.
+Board governance AI for Katy ISD trustees. Screen-aware overlay that answers questions about policy, meeting history, statutes, and TOMA compliance in real time.
 
-## Download
+## Install
 
-**[Download Latest Release (Windows x64)](https://github.com/satishkat77777/gavel-release/releases/latest)**
+**[Download Latest Release](https://github.com/satishkat77777/gavel-release/releases/latest)** (Windows x64)
 
-Or download a specific version from the [Releases](https://github.com/satishkat77777/gavel-release/releases) page.
+```
+1. Extract Gavel-win.zip to any folder
+2. Run gavel-install.cmd
+3. Enter @katyisd.org email and server URL
+```
 
-## Installation
+Requires Windows 10/11 (x64) and network access to the Gavel backend.
 
-1. Download `Gavel-Setup-x.x.x.exe` from the latest release
-2. Run the installer (one-click, no admin required)
-3. Launch Gavel
-4. Enter your `@katyisd.org` email and server URL
-5. Connected - start asking questions
+## What it does
 
-## Requirements
+- Floating overlay on top of all applications
+- Screen reading with one-click privacy toggle
+- Private file workspace with per-trustee isolation
+- 24 corpus tools: agendas, minutes, policies, statutes, 19 TAC, TEC ethics, UIL, PEIMS, TEA letters
+- Follow-up suggestions and TOMA compliance checks
 
-- Windows 10/11 (x64)
-- Network access to the Gavel backend server
-- A valid `@katyisd.org` email address
+## Shortcuts
 
-## Features
-
-- Floating overlay that stays on top of all applications
-- Screen-aware: understands what you're looking at
-- Privacy mode: disable screen reading with one click
-- Text-only queries when screen reading is off
-- File attachment support (images, PDFs, documents)
-- Follow-up suggestions based on context
-- TOMA compliance checking
-- Policy and statute search (355 meetings, 333 policies, 19k+ statute sections)
-
-## Auto-Update
-
-The application checks for updates automatically on every launch. When a new version is available, it downloads silently in the background and installs on the next restart. No action required.
-
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| Ctrl+Shift+G | Show/Hide Gavel |
-| Ctrl+Shift+Q | Quit Gavel |
+| Key | Action |
+|-----|--------|
+| `Ctrl+Shift+G` | Show/Hide |
+| `Ctrl+Shift+Q` | Quit |
 
 ## Troubleshooting
 
-**SmartScreen warning on first install:**
-Click "More info" then "Run anyway". The app is unsigned during the test phase.
-
-**Cannot reach server:**
-Open Settings (gear icon in panel header) and verify the server URL is correct.
-
-**Registration screen keeps appearing:**
-Click "Skip (already registered)" if you have previously connected.
-
-## Version History
-
-| Version | Date | Changes |
-|---------|------|---------|
-| 0.3.2 | 2026-08-19 | Auto-update via GitHub Releases, settings panel, registration fix |
-| 0.3.1 | 2026-08-17 | Fix registration overlay persistence |
-| 0.3.0 | 2026-08-14 | Self-registration, settings button, Langfuse integration |
+- **SmartScreen warning:** Click "More info" then "Run anyway" (unsigned during test phase)
+- **Cannot reach server:** Settings gear in panel header, verify URL
+- **Registration reappears:** Click "Skip (already registered)"
 
 ## Support
 
-Internal Katy ISD project. Contact the AI Engineering team for support.
+Internal Katy ISD project. Contact AI Engineering.

@@ -13,7 +13,7 @@ rem No admin, no registry, no code signing, no MDM. Uses curl.exe, certutil and
 rem tar.exe, all built into Windows 10 and 11.
 rem
 rem   gavel-install.cmd                            install, configure later
-rem   gavel-install.cmd http://10.101.47.187:3000  install and set the backend
+rem   gavel-install.cmd http://10.10.232.11:3000   install and set the backend
 rem ---------------------------------------------------------------------------
 
 set "REPO=satishkat77777/gavel-release"
